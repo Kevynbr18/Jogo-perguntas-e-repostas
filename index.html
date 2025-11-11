@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória - HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Jogo da Memória: Tags HTML</h1>
+    <div id="painel">
+      <span id="tentativas">Tentativas: 0</span>
+      <span id="acertos">Acertos: 0</span>
+      <span id="erros">Erros: 0</span>
+      <button id="btn-reiniciar" style="display: none;">Jogar Novamente</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="game-board"></div>
+  </main>
+
+  <footer>
+    <audio id="som-fundo" src="Musica_fundo.mp3" loop></audio>
+    <audio id="som-acerto" src="acerto.mp3"></audio>
+    <audio id="som-erro" src="erro.mp3"></audio>
+    <audio id="som-vitoria" src="Victori.mp3"></audio>
+    <img id="controle-musica" src="pause.png" alt="Controle Música" title="Ligar/Desligar música">
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
